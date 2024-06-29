@@ -5,3 +5,4 @@ deactivate accounts:
 - email
 - hosting
 - Daigo app
+- Daigo site
